@@ -1,0 +1,9 @@
+# 白名单：仅上传 PPT 课件与仓库说明
+*
+!.gitignore
+!README.md
+!*.pptx
+
+# 排除 Office 打开时生成的临时文件
+~$*
+.~*
